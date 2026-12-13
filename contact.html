@@ -76,6 +76,8 @@
           <label for="message">Message</label>
           <textarea id="message" name="message" required></textarea>
         </div>
+        <!-- Spam trap: hidden from people; Formspree silently drops submissions where bots fill it in -->
+        <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true" />
         <ul class="actions">
           <li><input type="submit" value="Send Message" class="button primary" /></li>
         </ul>
