@@ -1,0 +1,20 @@
+# Local tooling (not for the public site)
+.claude/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Secrets / environment
+.env
+.env.*
+
+# LaTeX build artifacts (cv.pdf is built by GitHub Actions)
+*.aux
+*.log
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.toc
